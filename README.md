@@ -11,7 +11,7 @@ React · TypeScript · Frontend Architecture · API & AI Integration
 
 ## 👨‍💻 About Me
 
-I'm a Frontend Developer with 2 years of professional experience in web development and a background in Computer Science from Ho Chi Minh City University of Technology (HCMUT).
+I'm a Frontend Developer with 3 years of professional experience in web development and a background in Computer Science from Ho Chi Minh City University of Technology (HCMUT).
 
 My main interests include building maintainable web applications, designing reusable UI components, managing application state, and optimizing frontend performance.
 
